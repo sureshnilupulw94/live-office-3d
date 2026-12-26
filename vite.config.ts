@@ -5,7 +5,10 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react(), wasm(), topLevelAwait()],
-  server: { host: true },
+  server: {
+    host: true,
+    allowedHosts: ['452fbd0d-4160-43be-bd26-0bdcde613870--5173.northcentralus.adcproxy.io'],
+  },
   optimizeDeps: {
     exclude: ['./src/sim/pkg/sim_core.js'],
   },
