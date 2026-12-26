@@ -1,0 +1,15 @@
+{
+  "name": "office-sim-core",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "office_sim_core_bg.wasm",
+    "office_sim_core.js",
+    "office_sim_core.d.ts"
+  ],
+  "main": "office_sim_core.js",
+  "types": "office_sim_core.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
